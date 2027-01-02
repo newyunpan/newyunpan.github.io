@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-29T09:40:19.295Z",
+  "updated": "2027-01-02T06:17:34.789Z",
   "users": [
     {
       "name": "neomiller",
@@ -29,6 +29,15 @@
       "n": "+dzkAeh7ly1dNbfP",
       "c": "WWJYg2MMoflAlHhzeyx51j9R58X7eh++6aiQuyuN5xARZZWERuW7ePTLkxhowqWdyVLvreCn7x0=",
       "createdAt": "2026-11-25T08:29:23.020Z"
+    },
+    {
+      "name": "陈运然",
+      "role": "user",
+      "it": 210000,
+      "s": "tscIR2gGtQN4kxHRnVUJ8w==",
+      "n": "KZ4Gf9WKgFwbGBlF",
+      "c": "x9u+uHoKc94sTdv9rcVQd6qcR1dobPu/coEuCfw+QHxAdGfUEFd4+TZ82GWQnc5s9MMux/gdF6s=",
+      "createdAt": "2027-01-02T06:17:33.450Z"
     }
   ]
 }
